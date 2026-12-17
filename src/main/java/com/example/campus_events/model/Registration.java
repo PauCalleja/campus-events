@@ -7,6 +7,7 @@ import java.time.LocalDate;
 
 @Entity
 @Table(
+        name = "registrations",
         uniqueConstraints = {
                 @UniqueConstraint(columnNames = {"event_id", "participant_id"})
         }

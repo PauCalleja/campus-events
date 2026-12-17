@@ -7,13 +7,14 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 @Entity
+@Table(name = "events")
 public class Event {
 
     @Id
     @GeneratedValue (strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name ="title", nullable = false, length = 100)
+    @Column(name ="title", nullable = false)
     private String title;
 
     @Column()
