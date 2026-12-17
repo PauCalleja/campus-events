@@ -6,6 +6,11 @@ import jakarta.persistence.*;
 import java.time.LocalDate;
 
 @Entity
+@Table(
+        uniqueConstraints = {
+                @UniqueConstraint(columnNames = {"event_id", "participant_id"})
+        }
+)
 public class Registration {
 
     @Id
